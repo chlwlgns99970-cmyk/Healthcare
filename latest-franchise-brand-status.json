@@ -1,8 +1,8 @@
 [
   {
     "brandId": "brand-ffd3bb1b019cf849",
-    "lastCheckedAt": "2026-12-06T01:00:48.468974+00:00",
-    "lastSuccessAt": "2026-12-06T01:00:48.468974+00:00",
+    "lastCheckedAt": "2026-12-07T01:16:57.991078+00:00",
+    "lastSuccessAt": "2026-12-07T01:16:57.991078+00:00",
     "lastResult": "REVIEW_REQUIRED",
     "lastMenuCount": 137,
     "lastNewCount": 0,
@@ -407,8 +407,8 @@
   },
   {
     "brandId": "brand-24df7e63c9c2314e",
-    "lastCheckedAt": "2026-12-06T01:00:37.074112+00:00",
-    "lastSuccessAt": "2026-12-06T01:00:37.074112+00:00",
+    "lastCheckedAt": "2026-12-07T01:16:50.446243+00:00",
+    "lastSuccessAt": "2026-12-07T01:16:50.446243+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 80,
     "lastNewCount": 0,
@@ -432,11 +432,11 @@
   },
   {
     "brandId": "brand-d857c6bf9eb6a6c0",
-    "lastCheckedAt": "2026-12-06T01:00:37.074658+00:00",
-    "lastSuccessAt": "2026-12-06T01:00:37.074658+00:00",
+    "lastCheckedAt": "2026-12-07T01:16:50.446650+00:00",
+    "lastSuccessAt": "2026-12-07T01:16:50.446650+00:00",
     "lastResult": "REVIEW_REQUIRED",
-    "lastMenuCount": 200,
-    "lastNewCount": 0,
+    "lastMenuCount": 203,
+    "lastNewCount": 3,
     "adapterTypes": [
       "burgerking-json"
     ],
@@ -457,8 +457,8 @@
   },
   {
     "brandId": "brand-2c14410b57ba9fc4",
-    "lastCheckedAt": "2026-12-06T01:00:48.202263+00:00",
-    "lastSuccessAt": "2026-12-06T01:00:48.202263+00:00",
+    "lastCheckedAt": "2026-12-07T01:16:59.405859+00:00",
+    "lastSuccessAt": "2026-12-07T01:16:59.405859+00:00",
     "lastResult": "REVIEW_REQUIRED",
     "lastMenuCount": 163,
     "lastNewCount": 0,
@@ -518,7 +518,7 @@
   },
   {
     "brandId": "brand-b0f892d2c591ca13",
-    "lastCheckedAt": "2026-12-06T01:05:10.311461+00:00",
+    "lastCheckedAt": "2026-12-07T01:21:44.104383+00:00",
     "lastSuccessAt": null,
     "lastResult": "FAILED",
     "lastMenuCount": 0,
@@ -571,8 +571,8 @@
         "adapter": "reviewed-html",
         "sourceType": "BROWSER",
         "status": "FETCH_FAILED",
-        "error": "TimeoutError",
-        "errorReason": "Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.momstouch.co.kr/menu/new.php?s_sect1=CG0003\", waiting until \"domcontentloaded\"\n",
+        "error": "Error",
+        "errorReason": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.momstouch.co.kr/menu/new.php?s_sect1=CG0003\nCall log:\n  - navigating to \"https://www.momstouch.co.kr/menu/new.php?s_sect1=CG0003\", waiting until",
         "attempts": 2
       },
       {
@@ -580,8 +580,8 @@
         "adapter": "reviewed-html",
         "sourceType": "BROWSER",
         "status": "FETCH_FAILED",
-        "error": "Error",
-        "errorReason": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.momstouch.co.kr/menu/new.php?s_sect1=CG0002\nCall log:\n  - navigating to \"https://www.momstouch.co.kr/menu/new.php?s_sect1=CG0002\", waiting until",
+        "error": "TimeoutError",
+        "errorReason": "Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.momstouch.co.kr/menu/new.php?s_sect1=CG0002\", waiting until \"domcontentloaded\"\n",
         "attempts": 2
       },
       {
@@ -589,8 +589,8 @@
         "adapter": "reviewed-html",
         "sourceType": "BROWSER",
         "status": "FETCH_FAILED",
-        "error": "TimeoutError",
-        "errorReason": "Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.momstouch.co.kr/menu/new.php?s_sect1=CG0001\", waiting until \"domcontentloaded\"\n",
+        "error": "Error",
+        "errorReason": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.momstouch.co.kr/menu/new.php?s_sect1=CG0001\nCall log:\n  - navigating to \"https://www.momstouch.co.kr/menu/new.php?s_sect1=CG0001\", waiting until",
         "attempts": 2
       },
       {
@@ -606,8 +606,8 @@
   },
   {
     "brandId": "brand-f91351461391155a",
-    "lastCheckedAt": "2026-12-06T01:00:43.887447+00:00",
-    "lastSuccessAt": "2026-12-06T01:00:43.887447+00:00",
+    "lastCheckedAt": "2026-12-07T01:16:55.948849+00:00",
+    "lastSuccessAt": "2026-12-07T01:16:55.948849+00:00",
     "lastResult": "REVIEW_REQUIRED",
     "lastMenuCount": 50,
     "lastNewCount": 0,
@@ -649,8 +649,8 @@
   },
   {
     "brandId": "brand-dfd7712a868b7cd2",
-    "lastCheckedAt": "2026-12-06T01:00:56.154558+00:00",
-    "lastSuccessAt": "2026-12-06T01:00:56.154558+00:00",
+    "lastCheckedAt": "2026-12-07T01:17:06.322333+00:00",
+    "lastSuccessAt": "2026-12-07T01:17:06.322333+00:00",
     "lastResult": "REVIEW_REQUIRED",
     "lastMenuCount": 123,
     "lastNewCount": 0,
@@ -809,8 +809,8 @@
   },
   {
     "brandId": "brand-792c9f221e49eb7e",
-    "lastCheckedAt": "2026-12-06T01:00:59.709367+00:00",
-    "lastSuccessAt": "2026-12-06T01:00:59.709367+00:00",
+    "lastCheckedAt": "2026-12-07T01:17:06.021549+00:00",
+    "lastSuccessAt": "2026-12-07T01:17:06.021549+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 83,
     "lastNewCount": 0,
@@ -924,8 +924,8 @@
   },
   {
     "brandId": "brand-45ddca38a87b3dcd",
-    "lastCheckedAt": "2026-12-06T01:00:55.619907+00:00",
-    "lastSuccessAt": "2026-12-06T01:00:55.619907+00:00",
+    "lastCheckedAt": "2026-12-07T01:17:03.728685+00:00",
+    "lastSuccessAt": "2026-12-07T01:17:03.728685+00:00",
     "lastResult": "REVIEW_REQUIRED",
     "lastMenuCount": 195,
     "lastNewCount": 0,
@@ -996,8 +996,8 @@
   },
   {
     "brandId": "brand-5b391ae396ab6901",
-    "lastCheckedAt": "2026-12-06T01:00:59.869373+00:00",
-    "lastSuccessAt": "2026-12-06T01:00:59.869373+00:00",
+    "lastCheckedAt": "2026-12-07T01:17:06.123196+00:00",
+    "lastSuccessAt": "2026-12-07T01:17:06.123196+00:00",
     "lastResult": "REVIEW_REQUIRED",
     "lastMenuCount": 120,
     "lastNewCount": 0,
@@ -1048,7 +1048,7 @@
   },
   {
     "brandId": "brand-dfbc0be6a9fb565a",
-    "lastCheckedAt": "2026-12-06T01:00:56.872870+00:00",
+    "lastCheckedAt": "2026-12-07T01:17:06.680775+00:00",
     "lastSuccessAt": "2026-11-30T01:25:43.599185+00:00",
     "lastResult": "FAILED",
     "lastMenuCount": 0,
@@ -1073,11 +1073,11 @@
   },
   {
     "brandId": "brand-913a908f005583f0",
-    "lastCheckedAt": "2026-12-06T01:01:24.145375+00:00",
-    "lastSuccessAt": "2026-12-06T01:01:24.145375+00:00",
+    "lastCheckedAt": "2026-12-07T01:17:18.158308+00:00",
+    "lastSuccessAt": "2026-12-07T01:17:18.158308+00:00",
     "lastResult": "REVIEW_REQUIRED",
-    "lastMenuCount": 99,
-    "lastNewCount": 0,
+    "lastMenuCount": 101,
+    "lastNewCount": 2,
     "adapterTypes": [
       "bbq-categories",
       "bbq-json"
@@ -1190,7 +1190,7 @@
   },
   {
     "brandId": "brand-1c90aeff2ad68611",
-    "lastCheckedAt": "2026-12-06T01:01:13.011634+00:00",
+    "lastCheckedAt": "2026-12-07T01:17:15.944466+00:00",
     "lastSuccessAt": "2026-10-21T22:25:51.487951+00:00",
     "lastResult": "FAILED",
     "lastMenuCount": 68,
@@ -1269,7 +1269,7 @@
   },
   {
     "brandId": "brand-6f80c60267f6bc73",
-    "lastCheckedAt": "2026-12-06T01:01:38.534176+00:00",
+    "lastCheckedAt": "2026-12-07T01:17:27.946357+00:00",
     "lastSuccessAt": "2026-10-20T22:23:06.956681+00:00",
     "lastResult": "FAILED",
     "lastMenuCount": 323,
@@ -1485,7 +1485,7 @@
   },
   {
     "brandId": "brand-044f74822bd63a2c",
-    "lastCheckedAt": "2026-12-06T01:01:14.269179+00:00",
+    "lastCheckedAt": "2026-12-07T01:17:17.238360+00:00",
     "lastSuccessAt": null,
     "lastResult": "FAILED",
     "lastMenuCount": 0,
@@ -1510,7 +1510,7 @@
   },
   {
     "brandId": "brand-9bd2fd2f30a9da68",
-    "lastCheckedAt": "2026-12-06T01:01:21.058771+00:00",
+    "lastCheckedAt": "2026-12-07T01:17:21.690049+00:00",
     "lastSuccessAt": null,
     "lastResult": "FAILED",
     "lastMenuCount": 0,
@@ -1616,8 +1616,8 @@
   },
   {
     "brandId": "brand-0dc8558d4e8f58fd",
-    "lastCheckedAt": "2026-12-06T01:02:25.372079+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:25.372079+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:07.132768+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:07.132768+00:00",
     "lastResult": "REVIEW_REQUIRED",
     "lastMenuCount": 523,
     "lastNewCount": 0,
@@ -2245,8 +2245,8 @@
   },
   {
     "brandId": "brand-db8f86831d5f2b94",
-    "lastCheckedAt": "2026-12-06T01:01:39.645957+00:00",
-    "lastSuccessAt": "2026-12-06T01:01:39.645957+00:00",
+    "lastCheckedAt": "2026-12-07T01:17:30.236409+00:00",
+    "lastSuccessAt": "2026-12-07T01:17:30.236409+00:00",
     "lastResult": "REVIEW_REQUIRED",
     "lastMenuCount": 200,
     "lastNewCount": 0,
@@ -2360,8 +2360,8 @@
   },
   {
     "brandId": "brand-149ee0d555be8e34",
-    "lastCheckedAt": "2026-12-06T01:02:02.851587+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:02.851587+00:00",
+    "lastCheckedAt": "2026-12-07T01:17:40.815253+00:00",
+    "lastSuccessAt": "2026-12-07T01:17:40.815253+00:00",
     "lastResult": "REVIEW_REQUIRED",
     "lastMenuCount": 202,
     "lastNewCount": 0,
@@ -2538,8 +2538,8 @@
   },
   {
     "brandId": "brand-2366ea85553dc984",
-    "lastCheckedAt": "2026-12-06T01:01:42.164102+00:00",
-    "lastSuccessAt": "2026-12-06T01:01:42.164102+00:00",
+    "lastCheckedAt": "2026-12-07T01:17:31.032046+00:00",
+    "lastSuccessAt": "2026-12-07T01:17:31.032046+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 19,
     "lastNewCount": 0,
@@ -2563,8 +2563,8 @@
   },
   {
     "brandId": "brand-9bbe44a999e4d158",
-    "lastCheckedAt": "2026-12-06T01:01:48.060903+00:00",
-    "lastSuccessAt": "2026-12-06T01:01:48.060903+00:00",
+    "lastCheckedAt": "2026-12-07T01:17:35.866685+00:00",
+    "lastSuccessAt": "2026-12-07T01:17:35.866685+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 7,
     "lastNewCount": 0,
@@ -2588,8 +2588,8 @@
   },
   {
     "brandId": "brand-9fe52457ea35b575",
-    "lastCheckedAt": "2026-12-06T01:01:49.202406+00:00",
-    "lastSuccessAt": "2026-12-06T01:01:49.202406+00:00",
+    "lastCheckedAt": "2026-12-07T01:17:36.490240+00:00",
+    "lastSuccessAt": "2026-12-07T01:17:36.490240+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 15,
     "lastNewCount": 0,
@@ -2613,8 +2613,8 @@
   },
   {
     "brandId": "brand-6b4062eb7d56bbc2",
-    "lastCheckedAt": "2026-12-06T01:01:57.568183+00:00",
-    "lastSuccessAt": "2026-12-06T01:01:57.568183+00:00",
+    "lastCheckedAt": "2026-12-07T01:17:40.569038+00:00",
+    "lastSuccessAt": "2026-12-07T01:17:40.569038+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 19,
     "lastNewCount": 0,
@@ -2674,8 +2674,8 @@
   },
   {
     "brandId": "brand-e237cdd96675b8e9",
-    "lastCheckedAt": "2026-12-06T01:01:58.713610+00:00",
-    "lastSuccessAt": "2026-12-06T01:01:58.713610+00:00",
+    "lastCheckedAt": "2026-12-07T01:17:41.236156+00:00",
+    "lastSuccessAt": "2026-12-07T01:17:41.236156+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 10,
     "lastNewCount": 0,
@@ -2699,8 +2699,8 @@
   },
   {
     "brandId": "brand-a6a2f91c0a858eab",
-    "lastCheckedAt": "2026-12-06T01:02:10.492476+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:10.492476+00:00",
+    "lastCheckedAt": "2026-12-07T01:17:51.242315+00:00",
+    "lastSuccessAt": "2026-12-07T01:17:51.242315+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 13,
     "lastNewCount": 0,
@@ -2733,8 +2733,8 @@
   },
   {
     "brandId": "brand-e391193d95fb4b22",
-    "lastCheckedAt": "2026-12-06T01:02:08.230334+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:08.230334+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:03.864260+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:03.864260+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 49,
     "lastNewCount": 0,
@@ -2785,8 +2785,8 @@
   },
   {
     "brandId": "brand-d12ac5629277dd74",
-    "lastCheckedAt": "2026-12-06T01:02:11.919015+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:11.919015+00:00",
+    "lastCheckedAt": "2026-12-07T01:17:56.520621+00:00",
+    "lastSuccessAt": "2026-12-07T01:17:56.520621+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 19,
     "lastNewCount": 0,
@@ -2829,8 +2829,8 @@
   },
   {
     "brandId": "brand-d3742bdc75b7cfff",
-    "lastCheckedAt": "2026-12-06T01:02:12.953495+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:12.953495+00:00",
+    "lastCheckedAt": "2026-12-07T01:17:57.155635+00:00",
+    "lastSuccessAt": "2026-12-07T01:17:57.155635+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 61,
     "lastNewCount": 0,
@@ -2854,8 +2854,8 @@
   },
   {
     "brandId": "brand-b06d5a467c2e2917",
-    "lastCheckedAt": "2026-12-06T01:02:14.513080+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:14.513080+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:01.949577+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:01.949577+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 8,
     "lastNewCount": 0,
@@ -2879,8 +2879,8 @@
   },
   {
     "brandId": "brand-517e6e3a0f2a227b",
-    "lastCheckedAt": "2026-12-06T01:02:15.774852+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:15.774852+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:03.042709+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:03.042709+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 90,
     "lastNewCount": 0,
@@ -2904,8 +2904,8 @@
   },
   {
     "brandId": "brand-3af4368565dc9463",
-    "lastCheckedAt": "2026-12-06T01:02:26.161291+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:26.161291+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:12.377517+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:12.377517+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 62,
     "lastNewCount": 0,
@@ -2974,8 +2974,8 @@
   },
   {
     "brandId": "brand-09811efd43af8395",
-    "lastCheckedAt": "2026-12-06T01:02:31.218033+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:31.218033+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:14.055074+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:14.055074+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 73,
     "lastNewCount": 0,
@@ -3044,8 +3044,8 @@
   },
   {
     "brandId": "brand-62da25d9478406f9",
-    "lastCheckedAt": "2026-12-06T01:02:32.364104+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:32.364104+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:14.411586+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:14.411586+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 29,
     "lastNewCount": 0,
@@ -3114,8 +3114,8 @@
   },
   {
     "brandId": "brand-52b7eab533bf064f",
-    "lastCheckedAt": "2026-12-06T01:02:27.074938+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:27.074938+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:13.144523+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:13.144523+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 22,
     "lastNewCount": 0,
@@ -3139,8 +3139,8 @@
   },
   {
     "brandId": "brand-98d0269278f56dd7",
-    "lastCheckedAt": "2026-12-06T01:02:31.042412+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:31.042412+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:15.546634+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:15.546634+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 21,
     "lastNewCount": 0,
@@ -3198,8 +3198,8 @@
   },
   {
     "brandId": "brand-4971bd13f52f50ae",
-    "lastCheckedAt": "2026-12-06T01:02:32.180207+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:32.180207+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:14.660613+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:14.660613+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 4,
     "lastNewCount": 0,
@@ -3223,8 +3223,8 @@
   },
   {
     "brandId": "brand-bd40e3bf63110e3a",
-    "lastCheckedAt": "2026-12-06T01:02:32.506982+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:32.506982+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:14.990079+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:14.990079+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 71,
     "lastNewCount": 0,
@@ -3248,8 +3248,8 @@
   },
   {
     "brandId": "brand-2d083c367c257949",
-    "lastCheckedAt": "2026-12-06T01:02:33.524188+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:33.524188+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:16.090787+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:16.090787+00:00",
     "lastResult": "REVIEW_REQUIRED",
     "lastMenuCount": 95,
     "lastNewCount": 0,
@@ -3273,8 +3273,8 @@
   },
   {
     "brandId": "brand-d788dc4427d306fe",
-    "lastCheckedAt": "2026-12-06T01:02:33.638966+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:33.638966+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:16.577306+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:16.577306+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 57,
     "lastNewCount": 0,
@@ -3298,8 +3298,8 @@
   },
   {
     "brandId": "brand-440ae94a942a4921",
-    "lastCheckedAt": "2026-12-06T01:02:41.540086+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:41.540086+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:21.301472+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:21.301472+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 83,
     "lastNewCount": 0,
@@ -3377,8 +3377,8 @@
   },
   {
     "brandId": "brand-71bb2f53e15c0897",
-    "lastCheckedAt": "2026-12-06T01:02:34.519466+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:34.519466+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:17.036238+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:17.036238+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 41,
     "lastNewCount": 0,
@@ -3402,8 +3402,8 @@
   },
   {
     "brandId": "brand-2a13283561756adc",
-    "lastCheckedAt": "2026-12-06T01:02:35.859800+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:35.859800+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:17.880926+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:17.880926+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 9,
     "lastNewCount": 0,
@@ -3427,8 +3427,8 @@
   },
   {
     "brandId": "brand-8420421dae1f2ef3",
-    "lastCheckedAt": "2026-12-06T01:02:44.252560+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:44.252560+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:22.145488+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:22.145488+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 37,
     "lastNewCount": 0,
@@ -3497,8 +3497,8 @@
   },
   {
     "brandId": "brand-dfe7aafc7b485943",
-    "lastCheckedAt": "2026-12-06T01:02:46.641454+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:46.641454+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:23.682446+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:23.682446+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 60,
     "lastNewCount": 0,
@@ -3601,8 +3601,8 @@
   },
   {
     "brandId": "brand-3869f6f268d4afd6",
-    "lastCheckedAt": "2026-12-06T01:02:42.314129+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:42.314129+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:21.977917+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:21.977917+00:00",
     "lastResult": "REVIEW_REQUIRED",
     "lastMenuCount": 115,
     "lastNewCount": 0,
@@ -3626,8 +3626,8 @@
   },
   {
     "brandId": "brand-39adcc9276d724e2",
-    "lastCheckedAt": "2026-12-06T01:02:44.919900+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:44.919900+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:22.810888+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:22.810888+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 79,
     "lastNewCount": 0,
@@ -3651,8 +3651,8 @@
   },
   {
     "brandId": "brand-e37848e7ad911d2a",
-    "lastCheckedAt": "2026-12-06T01:02:45.906706+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:45.906706+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:23.481511+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:23.481511+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 64,
     "lastNewCount": 0,
@@ -3676,8 +3676,8 @@
   },
   {
     "brandId": "brand-e1baf7db5ac285a7",
-    "lastCheckedAt": "2026-12-06T01:02:46.880308+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:46.880308+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:24.128502+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:24.128502+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 37,
     "lastNewCount": 0,
@@ -3701,8 +3701,8 @@
   },
   {
     "brandId": "brand-0e65f6b77b14e324",
-    "lastCheckedAt": "2026-12-06T01:02:47.681456+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:47.681456+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:24.359187+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:24.359187+00:00",
     "lastResult": "REVIEW_REQUIRED",
     "lastMenuCount": 27,
     "lastNewCount": 0,
@@ -3726,8 +3726,8 @@
   },
   {
     "brandId": "brand-5cf4a5c95ff85d3a",
-    "lastCheckedAt": "2026-12-06T01:02:47.811471+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:47.811471+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:24.645444+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:24.645444+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 15,
     "lastNewCount": 0,
@@ -3751,8 +3751,8 @@
   },
   {
     "brandId": "brand-9e7aeb464781f115",
-    "lastCheckedAt": "2026-12-06T01:02:48.400315+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:48.400315+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:24.879707+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:24.879707+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 58,
     "lastNewCount": 0,
@@ -3801,8 +3801,8 @@
   },
   {
     "brandId": "brand-a9a4ba8b5ad2ca3d",
-    "lastCheckedAt": "2026-12-06T01:02:48.468869+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:48.468869+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:25.031589+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:25.031589+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 9,
     "lastNewCount": 0,
@@ -3826,8 +3826,8 @@
   },
   {
     "brandId": "brand-1da93338e8beedb8",
-    "lastCheckedAt": "2026-12-06T01:02:52.199424+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:52.199424+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:27.428397+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:27.428397+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 56,
     "lastNewCount": 0,
@@ -3861,8 +3861,8 @@
   },
   {
     "brandId": "brand-3c12a830fd8e20dd",
-    "lastCheckedAt": "2026-12-06T01:02:53.751377+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:53.751377+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:28.956339+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:28.956339+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 58,
     "lastNewCount": 0,
@@ -3896,8 +3896,8 @@
   },
   {
     "brandId": "brand-b028605b3b64ee47",
-    "lastCheckedAt": "2026-12-06T01:03:01.855472+00:00",
-    "lastSuccessAt": "2026-12-06T01:03:01.855472+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:33.729598+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:33.729598+00:00",
     "lastResult": "REVIEW_REQUIRED",
     "lastMenuCount": 41,
     "lastNewCount": 0,
@@ -3966,8 +3966,8 @@
   },
   {
     "brandId": "brand-1bc146a27ab0e421",
-    "lastCheckedAt": "2026-12-06T01:02:55.159800+00:00",
-    "lastSuccessAt": "2026-12-06T01:02:55.159800+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:29.722307+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:29.722307+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 46,
     "lastNewCount": 0,
@@ -3991,10 +3991,10 @@
   },
   {
     "brandId": "brand-29327af78758b6f5",
-    "lastCheckedAt": "2026-12-06T01:03:00.433213+00:00",
-    "lastSuccessAt": "2026-11-28T02:04:19.361148+00:00",
-    "lastResult": "FAILED",
-    "lastMenuCount": 0,
+    "lastCheckedAt": "2026-12-07T01:18:53.076517+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:53.076517+00:00",
+    "lastResult": "REVIEW_REQUIRED",
+    "lastMenuCount": 97,
     "lastNewCount": 0,
     "adapterTypes": [
       "subway-list"
@@ -4007,71 +4007,71 @@
         "sourceUrl": "https://www.subway.co.kr/menuList/sandwich",
         "adapter": "subway-list",
         "sourceType": "BROWSER",
-        "status": "FETCH_FAILED",
-        "error": "PublicAccessDenied",
-        "errorReason": "ACCESS_DENIED: 403",
+        "status": "SUCCESS",
+        "error": null,
+        "errorReason": null,
         "attempts": 1
       },
       {
         "sourceUrl": "https://www.subway.co.kr/menuList/grain_salad",
         "adapter": "subway-list",
         "sourceType": "BROWSER",
-        "status": "FETCH_FAILED",
-        "error": "PublicAccessDenied",
-        "errorReason": "ACCESS_DENIED: 403",
+        "status": "SUCCESS",
+        "error": null,
+        "errorReason": null,
         "attempts": 1
       },
       {
         "sourceUrl": "https://www.subway.co.kr/menuList/salad",
         "adapter": "subway-list",
         "sourceType": "BROWSER",
-        "status": "FETCH_FAILED",
-        "error": "PublicAccessDenied",
-        "errorReason": "ACCESS_DENIED: 403",
+        "status": "SUCCESS",
+        "error": null,
+        "errorReason": null,
         "attempts": 1
       },
       {
         "sourceUrl": "https://www.subway.co.kr/menuList/unit",
         "adapter": "subway-list",
         "sourceType": "BROWSER",
-        "status": "FETCH_FAILED",
-        "error": "PublicAccessDenied",
-        "errorReason": "ACCESS_DENIED: 403",
+        "status": "SUCCESS",
+        "error": null,
+        "errorReason": null,
         "attempts": 1
       },
       {
         "sourceUrl": "https://www.subway.co.kr/menuList/morning",
         "adapter": "subway-list",
         "sourceType": "BROWSER",
-        "status": "FETCH_FAILED",
-        "error": "PublicAccessDenied",
-        "errorReason": "ACCESS_DENIED: 403",
+        "status": "SUCCESS",
+        "error": null,
+        "errorReason": null,
         "attempts": 1
       },
       {
         "sourceUrl": "https://www.subway.co.kr/menuList/sidedrink",
         "adapter": "subway-list",
         "sourceType": "BROWSER",
-        "status": "FETCH_FAILED",
-        "error": "PublicAccessDenied",
-        "errorReason": "ACCESS_DENIED: 403",
+        "status": "SUCCESS",
+        "error": null,
+        "errorReason": null,
         "attempts": 1
       },
       {
         "sourceUrl": "https://www.subway.co.kr/menuList/catering",
         "adapter": "subway-list",
         "sourceType": "BROWSER",
-        "status": "FETCH_FAILED",
-        "error": "PublicAccessDenied",
-        "errorReason": "ACCESS_DENIED: 403",
+        "status": "SUCCESS",
+        "error": null,
+        "errorReason": null,
         "attempts": 1
       }
     ]
   },
   {
     "brandId": "brand-70ce8c35375d9fae",
-    "lastCheckedAt": "2026-12-06T01:03:19.362591+00:00",
-    "lastSuccessAt": "2026-12-06T01:03:19.362591+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:47.868962+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:47.868962+00:00",
     "lastResult": "REVIEW_REQUIRED",
     "lastMenuCount": 65,
     "lastNewCount": 0,
@@ -4239,7 +4239,7 @@
   },
   {
     "brandId": "brand-8032e5a2633bc1e3",
-    "lastCheckedAt": "2026-12-06T01:03:03.478140+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:36.391536+00:00",
     "lastSuccessAt": "2026-10-29T23:22:39.016852+00:00",
     "lastResult": "FAILED",
     "lastMenuCount": 0,
@@ -4336,10 +4336,10 @@
   },
   {
     "brandId": "brand-adb1fa3e7378cd49",
-    "lastCheckedAt": "2026-12-06T01:03:39.910312+00:00",
+    "lastCheckedAt": "2026-12-07T01:19:34.102741+00:00",
     "lastSuccessAt": "2026-11-30T01:29:23.367281+00:00",
     "lastResult": "FAILED",
-    "lastMenuCount": 31,
+    "lastMenuCount": 48,
     "lastNewCount": 0,
     "adapterTypes": [
       "camto-toast-modal",
@@ -4363,9 +4363,9 @@
         "sourceUrl": "https://camtotoast.com/46",
         "adapter": "reviewed-image-labels",
         "sourceType": "HTML",
-        "status": "FETCH_FAILED",
-        "error": "HTTPError",
-        "errorReason": "HTTP Error 403: Forbidden",
+        "status": "SUCCESS",
+        "error": null,
+        "errorReason": null,
         "attempts": 1
       },
       {
@@ -4381,8 +4381,8 @@
   },
   {
     "brandId": "brand-d715f712d950d0e8",
-    "lastCheckedAt": "2026-12-06T01:03:03.751707+00:00",
-    "lastSuccessAt": "2026-12-06T01:03:03.751707+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:48.862431+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:48.862431+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 38,
     "lastNewCount": 0,
@@ -4406,8 +4406,8 @@
   },
   {
     "brandId": "brand-2891bc50e9e622e6",
-    "lastCheckedAt": "2026-12-06T01:03:09.010721+00:00",
-    "lastSuccessAt": "2026-12-06T01:03:09.010721+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:52.510085+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:52.510085+00:00",
     "lastResult": "REVIEW_REQUIRED",
     "lastMenuCount": 53,
     "lastNewCount": 0,
@@ -4519,8 +4519,8 @@
   },
   {
     "brandId": "brand-e7bc4d2ab88a800c",
-    "lastCheckedAt": "2026-12-06T01:03:19.342335+00:00",
-    "lastSuccessAt": "2026-12-06T01:03:19.342335+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:59.622154+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:59.622154+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 53,
     "lastNewCount": 0,
@@ -4562,8 +4562,8 @@
   },
   {
     "brandId": "brand-c253f58a17fc9b81",
-    "lastCheckedAt": "2026-12-06T01:03:25.076749+00:00",
-    "lastSuccessAt": "2026-12-06T01:03:25.076749+00:00",
+    "lastCheckedAt": "2026-12-07T01:18:58.224613+00:00",
+    "lastSuccessAt": "2026-12-07T01:18:58.224613+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 5,
     "lastNewCount": 0,
@@ -4623,8 +4623,8 @@
   },
   {
     "brandId": "brand-c242a10bbca4c411",
-    "lastCheckedAt": "2026-12-06T01:03:48.999111+00:00",
-    "lastSuccessAt": "2026-12-06T01:03:48.999111+00:00",
+    "lastCheckedAt": "2026-12-07T01:19:42.324774+00:00",
+    "lastSuccessAt": "2026-12-07T01:19:42.324774+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 44,
     "lastNewCount": 0,
@@ -4666,8 +4666,8 @@
   },
   {
     "brandId": "brand-1e99fd5b57a9f5cb",
-    "lastCheckedAt": "2026-12-06T01:03:26.200355+00:00",
-    "lastSuccessAt": "2026-12-06T01:03:26.200355+00:00",
+    "lastCheckedAt": "2026-12-07T01:19:01.683317+00:00",
+    "lastSuccessAt": "2026-12-07T01:19:01.683317+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 31,
     "lastNewCount": 0,
@@ -4691,8 +4691,8 @@
   },
   {
     "brandId": "brand-f4abfad35563de25",
-    "lastCheckedAt": "2026-12-06T01:03:36.285551+00:00",
-    "lastSuccessAt": "2026-12-06T01:03:36.285551+00:00",
+    "lastCheckedAt": "2026-12-07T01:19:07.877820+00:00",
+    "lastSuccessAt": "2026-12-07T01:19:07.877820+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 33,
     "lastNewCount": 0,
@@ -4761,8 +4761,8 @@
   },
   {
     "brandId": "brand-b0d0c4de8cdf23bc",
-    "lastCheckedAt": "2026-12-06T01:03:37.879243+00:00",
-    "lastSuccessAt": "2026-12-06T01:03:37.879243+00:00",
+    "lastCheckedAt": "2026-12-07T01:19:08.856461+00:00",
+    "lastSuccessAt": "2026-12-07T01:19:08.856461+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 62,
     "lastNewCount": 0,
@@ -4786,10 +4786,10 @@
   },
   {
     "brandId": "brand-57244fb148c377c6",
-    "lastCheckedAt": "2026-12-06T01:03:52.297604+00:00",
-    "lastSuccessAt": "2026-12-06T01:03:52.297604+00:00",
+    "lastCheckedAt": "2026-12-07T01:19:17.978096+00:00",
+    "lastSuccessAt": "2026-12-07T01:19:17.978096+00:00",
     "lastResult": "REVIEW_REQUIRED",
-    "lastMenuCount": 91,
+    "lastMenuCount": 89,
     "lastNewCount": 0,
     "adapterTypes": [
       "banolim-native"
@@ -4800,15 +4800,6 @@
     "sources": [
       {
         "sourceUrl": "https://order.banolimpizza.com/menu/list?categoryId=1",
-        "adapter": "banolim-native",
-        "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
-        "attempts": 1
-      },
-      {
-        "sourceUrl": "https://order.banolimpizza.com/menu/list?categoryId=17",
         "adapter": "banolim-native",
         "sourceType": "HTML",
         "status": "SUCCESS",
@@ -4892,8 +4883,8 @@
   },
   {
     "brandId": "brand-41b772c57bada9f9",
-    "lastCheckedAt": "2026-12-06T01:03:39.997498+00:00",
-    "lastSuccessAt": "2026-12-06T01:03:39.997498+00:00",
+    "lastCheckedAt": "2026-12-07T01:19:18.909826+00:00",
+    "lastSuccessAt": "2026-12-07T01:19:18.909826+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 34,
     "lastNewCount": 0,
@@ -4917,8 +4908,8 @@
   },
   {
     "brandId": "brand-69ad361cd26106b1",
-    "lastCheckedAt": "2026-12-06T01:03:41.226788+00:00",
-    "lastSuccessAt": "2026-12-06T01:03:41.226788+00:00",
+    "lastCheckedAt": "2026-12-07T01:19:19.800126+00:00",
+    "lastSuccessAt": "2026-12-07T01:19:19.800126+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 47,
     "lastNewCount": 0,
@@ -4942,8 +4933,8 @@
   },
   {
     "brandId": "brand-2cf7eb0ea975163d",
-    "lastCheckedAt": "2026-12-06T01:03:52.241669+00:00",
-    "lastSuccessAt": "2026-12-06T01:03:52.241669+00:00",
+    "lastCheckedAt": "2026-12-07T01:19:34.563099+00:00",
+    "lastSuccessAt": "2026-12-07T01:19:34.563099+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 11,
     "lastNewCount": 0,
@@ -4967,8 +4958,8 @@
   },
   {
     "brandId": "brand-537263c2bc830a08",
-    "lastCheckedAt": "2026-12-06T01:04:00.332081+00:00",
-    "lastSuccessAt": "2026-12-06T01:04:00.332081+00:00",
+    "lastCheckedAt": "2026-12-07T01:19:39.963132+00:00",
+    "lastSuccessAt": "2026-12-07T01:19:39.963132+00:00",
     "lastResult": "REVIEW_REQUIRED",
     "lastMenuCount": 322,
     "lastNewCount": 0,
@@ -5028,10 +5019,10 @@
   },
   {
     "brandId": "brand-1742b64ed29107ac",
-    "lastCheckedAt": "2026-12-06T01:03:56.414762+00:00",
+    "lastCheckedAt": "2026-12-07T01:19:42.068673+00:00",
     "lastSuccessAt": "2026-12-06T01:03:56.414762+00:00",
-    "lastResult": "REVIEW_REQUIRED",
-    "lastMenuCount": 150,
+    "lastResult": "FAILED",
+    "lastMenuCount": 0,
     "lastNewCount": 0,
     "adapterTypes": [
       "reviewed-delivery"
@@ -5044,62 +5035,62 @@
         "sourceUrl": "https://www.baskinrobbins.co.kr/menu/list.php?category=A",
         "adapter": "reviewed-delivery",
         "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
+        "status": "FETCH_FAILED",
+        "error": "HTTPError",
+        "errorReason": "HTTP Error 404: Not Found",
         "attempts": 1
       },
       {
         "sourceUrl": "https://www.baskinrobbins.co.kr/menu/list.php?category=B",
         "adapter": "reviewed-delivery",
         "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
+        "status": "FETCH_FAILED",
+        "error": "HTTPError",
+        "errorReason": "HTTP Error 404: Not Found",
         "attempts": 1
       },
       {
         "sourceUrl": "https://www.baskinrobbins.co.kr/menu/list.php?category=E",
         "adapter": "reviewed-delivery",
         "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
+        "status": "FETCH_FAILED",
+        "error": "HTTPError",
+        "errorReason": "HTTP Error 404: Not Found",
         "attempts": 1
       },
       {
         "sourceUrl": "https://www.baskinrobbins.co.kr/menu/list.php?category=F",
         "adapter": "reviewed-delivery",
         "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
+        "status": "FETCH_FAILED",
+        "error": "HTTPError",
+        "errorReason": "HTTP Error 404: Not Found",
         "attempts": 1
       },
       {
         "sourceUrl": "https://www.baskinrobbins.co.kr/menu/list_subcategory.php?category=C",
         "adapter": "reviewed-delivery",
         "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
+        "status": "FETCH_FAILED",
+        "error": "HTTPError",
+        "errorReason": "HTTP Error 404: Not Found",
         "attempts": 1
       },
       {
         "sourceUrl": "https://www.baskinrobbins.co.kr/menu/list_subcategory.php?category=D",
         "adapter": "reviewed-delivery",
         "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
+        "status": "FETCH_FAILED",
+        "error": "HTTPError",
+        "errorReason": "HTTP Error 404: Not Found",
         "attempts": 1
       }
     ]
   },
   {
     "brandId": "brand-7dfea7361415a819",
-    "lastCheckedAt": "2026-12-06T01:05:20.307143+00:00",
-    "lastSuccessAt": "2026-12-06T01:05:20.307143+00:00",
+    "lastCheckedAt": "2026-12-07T01:20:45.808821+00:00",
+    "lastSuccessAt": "2026-12-07T01:20:45.808821+00:00",
     "lastResult": "REVIEW_REQUIRED",
     "lastMenuCount": 541,
     "lastNewCount": 0,
@@ -5546,8 +5537,8 @@
   },
   {
     "brandId": "brand-61b7f46d49620328",
-    "lastCheckedAt": "2026-12-06T01:03:58.446269+00:00",
-    "lastSuccessAt": "2026-12-06T01:03:58.446269+00:00",
+    "lastCheckedAt": "2026-12-07T01:19:45.424158+00:00",
+    "lastSuccessAt": "2026-12-07T01:19:45.424158+00:00",
     "lastResult": "REVIEW_REQUIRED",
     "lastMenuCount": 107,
     "lastNewCount": 0,
@@ -5571,8 +5562,8 @@
   },
   {
     "brandId": "brand-3d3d7aa34cc1f578",
-    "lastCheckedAt": "2026-12-06T01:04:01.158934+00:00",
-    "lastSuccessAt": "2026-12-06T01:04:01.158934+00:00",
+    "lastCheckedAt": "2026-12-07T01:19:47.708795+00:00",
+    "lastSuccessAt": "2026-12-07T01:19:47.708795+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 54,
     "lastNewCount": 0,
@@ -5596,8 +5587,8 @@
   },
   {
     "brandId": "brand-53314eb3760b340b",
-    "lastCheckedAt": "2026-12-06T01:04:17.785714+00:00",
-    "lastSuccessAt": "2026-12-06T01:04:17.785714+00:00",
+    "lastCheckedAt": "2026-12-07T01:19:55.423828+00:00",
+    "lastSuccessAt": "2026-12-07T01:19:55.423828+00:00",
     "lastResult": "REVIEW_REQUIRED",
     "lastMenuCount": 164,
     "lastNewCount": 0,
@@ -5675,7 +5666,7 @@
   },
   {
     "brandId": "brand-07de1aee884692c4",
-    "lastCheckedAt": "2026-12-06T01:04:25.009265+00:00",
+    "lastCheckedAt": "2026-12-07T01:20:04.075629+00:00",
     "lastSuccessAt": "2026-11-30T01:30:41.067939+00:00",
     "lastResult": "FAILED",
     "lastMenuCount": 41,
@@ -5817,8 +5808,8 @@
   },
   {
     "brandId": "brand-35225ece8d72c5b9",
-    "lastCheckedAt": "2026-12-06T01:04:20.312625+00:00",
-    "lastSuccessAt": "2026-12-06T01:04:20.312625+00:00",
+    "lastCheckedAt": "2026-12-07T01:19:56.315108+00:00",
+    "lastSuccessAt": "2026-12-07T01:19:56.315108+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 109,
     "lastNewCount": 0,
@@ -5842,8 +5833,8 @@
   },
   {
     "brandId": "brand-977382baa9a9159b",
-    "lastCheckedAt": "2026-12-06T01:04:22.422125+00:00",
-    "lastSuccessAt": "2026-12-06T01:04:22.422125+00:00",
+    "lastCheckedAt": "2026-12-07T01:19:58.145096+00:00",
+    "lastSuccessAt": "2026-12-07T01:19:58.145096+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 53,
     "lastNewCount": 0,
@@ -5867,8 +5858,8 @@
   },
   {
     "brandId": "brand-fdb71b87248a93b9",
-    "lastCheckedAt": "2026-12-06T01:04:39.834395+00:00",
-    "lastSuccessAt": "2026-12-06T01:04:39.834395+00:00",
+    "lastCheckedAt": "2026-12-07T01:20:08.225221+00:00",
+    "lastSuccessAt": "2026-12-07T01:20:08.225221+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 135,
     "lastNewCount": 0,
@@ -5973,10 +5964,10 @@
   },
   {
     "brandId": "brand-9d8b8d6c615c6ee7",
-    "lastCheckedAt": "2026-12-06T01:04:34.135077+00:00",
+    "lastCheckedAt": "2026-12-07T01:20:05.097837+00:00",
     "lastSuccessAt": "2026-12-06T01:04:34.135077+00:00",
-    "lastResult": "REVIEW_REQUIRED",
-    "lastMenuCount": 234,
+    "lastResult": "FAILED",
+    "lastMenuCount": 0,
     "lastNewCount": 0,
     "adapterTypes": [
       "dunkin-native"
@@ -5989,197 +5980,17 @@
         "sourceUrl": "https://www.dunkindonuts.co.kr/menu?cat=1",
         "adapter": "dunkin-native",
         "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
-        "attempts": 1
-      },
-      {
-        "sourceUrl": "https://www.dunkindonuts.co.kr/menu?cat=2",
-        "adapter": "dunkin-native",
-        "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
-        "attempts": 1
-      },
-      {
-        "sourceUrl": "https://www.dunkindonuts.co.kr/menu?cat=6",
-        "adapter": "dunkin-native",
-        "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
-        "attempts": 1
-      },
-      {
-        "sourceUrl": "https://www.dunkindonuts.co.kr/menu?cat=3",
-        "adapter": "dunkin-native",
-        "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
-        "attempts": 1
-      },
-      {
-        "sourceUrl": "https://www.dunkindonuts.co.kr/menu?cat=5",
-        "adapter": "dunkin-native",
-        "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
-        "attempts": 1
-      },
-      {
-        "sourceUrl": "https://www.dunkindonuts.co.kr/menu?cat=1&page=2",
-        "adapter": "dunkin-native",
-        "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
-        "attempts": 1
-      },
-      {
-        "sourceUrl": "https://www.dunkindonuts.co.kr/menu?cat=1&page=3",
-        "adapter": "dunkin-native",
-        "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
-        "attempts": 1
-      },
-      {
-        "sourceUrl": "https://www.dunkindonuts.co.kr/menu?cat=1&page=4",
-        "adapter": "dunkin-native",
-        "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
-        "attempts": 1
-      },
-      {
-        "sourceUrl": "https://www.dunkindonuts.co.kr/menu?cat=1&page=5",
-        "adapter": "dunkin-native",
-        "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
-        "attempts": 1
-      },
-      {
-        "sourceUrl": "https://www.dunkindonuts.co.kr/menu?cat=1&page=6",
-        "adapter": "dunkin-native",
-        "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
-        "attempts": 1
-      },
-      {
-        "sourceUrl": "https://www.dunkindonuts.co.kr/menu?cat=1&page=7",
-        "adapter": "dunkin-native",
-        "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
-        "attempts": 1
-      },
-      {
-        "sourceUrl": "https://www.dunkindonuts.co.kr/menu?cat=1&page=8",
-        "adapter": "dunkin-native",
-        "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
-        "attempts": 1
-      },
-      {
-        "sourceUrl": "https://www.dunkindonuts.co.kr/menu?cat=1&page=9",
-        "adapter": "dunkin-native",
-        "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
-        "attempts": 1
-      },
-      {
-        "sourceUrl": "https://www.dunkindonuts.co.kr/menu?cat=2&page=2",
-        "adapter": "dunkin-native",
-        "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
-        "attempts": 1
-      },
-      {
-        "sourceUrl": "https://www.dunkindonuts.co.kr/menu?cat=6&page=2",
-        "adapter": "dunkin-native",
-        "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
-        "attempts": 1
-      },
-      {
-        "sourceUrl": "https://www.dunkindonuts.co.kr/menu?cat=3&page=2",
-        "adapter": "dunkin-native",
-        "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
-        "attempts": 1
-      },
-      {
-        "sourceUrl": "https://www.dunkindonuts.co.kr/menu?cat=3&page=3",
-        "adapter": "dunkin-native",
-        "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
-        "attempts": 1
-      },
-      {
-        "sourceUrl": "https://www.dunkindonuts.co.kr/menu?cat=3&page=4",
-        "adapter": "dunkin-native",
-        "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
-        "attempts": 1
-      },
-      {
-        "sourceUrl": "https://www.dunkindonuts.co.kr/menu?cat=3&page=5",
-        "adapter": "dunkin-native",
-        "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
-        "attempts": 1
-      },
-      {
-        "sourceUrl": "https://www.dunkindonuts.co.kr/menu?cat=5&page=2",
-        "adapter": "dunkin-native",
-        "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
-        "attempts": 1
-      },
-      {
-        "sourceUrl": "https://www.dunkindonuts.co.kr/menu?cat=5&page=3",
-        "adapter": "dunkin-native",
-        "sourceType": "HTML",
-        "status": "SUCCESS",
-        "error": null,
-        "errorReason": null,
+        "status": "FETCH_FAILED",
+        "error": "HTTPError",
+        "errorReason": "HTTP Error 404: Not Found",
         "attempts": 1
       }
     ]
   },
   {
     "brandId": "brand-5203807bf8b4bc7a",
-    "lastCheckedAt": "2026-12-06T01:04:34.401596+00:00",
-    "lastSuccessAt": "2026-12-06T01:04:34.401596+00:00",
+    "lastCheckedAt": "2026-12-07T01:20:05.888892+00:00",
+    "lastSuccessAt": "2026-12-07T01:20:05.888892+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 12,
     "lastNewCount": 0,
@@ -6203,8 +6014,8 @@
   },
   {
     "brandId": "brand-7b853dd449517e57",
-    "lastCheckedAt": "2026-12-06T01:04:35.540256+00:00",
-    "lastSuccessAt": "2026-12-06T01:04:35.540256+00:00",
+    "lastCheckedAt": "2026-12-07T01:20:06.754384+00:00",
+    "lastSuccessAt": "2026-12-07T01:20:06.754384+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 32,
     "lastNewCount": 0,
@@ -6228,7 +6039,7 @@
   },
   {
     "brandId": "brand-a0302f70b937755f",
-    "lastCheckedAt": "2026-12-06T01:04:46.313951+00:00",
+    "lastCheckedAt": "2026-12-07T01:20:17.037298+00:00",
     "lastSuccessAt": "2026-12-03T20:16:23.649955+00:00",
     "lastResult": "FAILED",
     "lastMenuCount": 0,
@@ -6253,8 +6064,8 @@
   },
   {
     "brandId": "brand-9f125dd967fd168e",
-    "lastCheckedAt": "2026-12-06T01:04:43.571434+00:00",
-    "lastSuccessAt": "2026-12-06T01:04:43.571434+00:00",
+    "lastCheckedAt": "2026-12-07T01:20:08.989875+00:00",
+    "lastSuccessAt": "2026-12-07T01:20:08.989875+00:00",
     "lastResult": "REVIEW_REQUIRED",
     "lastMenuCount": 52,
     "lastNewCount": 0,
@@ -6278,7 +6089,7 @@
   },
   {
     "brandId": "brand-e32a9313e634ead7",
-    "lastCheckedAt": "2026-12-06T01:04:52.548744+00:00",
+    "lastCheckedAt": "2026-12-07T01:20:13.692023+00:00",
     "lastSuccessAt": "2026-12-03T20:16:41.694433+00:00",
     "lastResult": "FAILED",
     "lastMenuCount": 0,
@@ -6465,7 +6276,7 @@
   },
   {
     "brandId": "brand-a7444ee050c62abd",
-    "lastCheckedAt": "2026-12-06T01:04:54.617715+00:00",
+    "lastCheckedAt": "2026-12-07T01:20:15.418067+00:00",
     "lastSuccessAt": null,
     "lastResult": "FAILED",
     "lastMenuCount": 0,
@@ -6490,8 +6301,8 @@
   },
   {
     "brandId": "brand-cf57c271fe920362",
-    "lastCheckedAt": "2026-12-06T01:04:56.332623+00:00",
-    "lastSuccessAt": "2026-12-06T01:04:56.332623+00:00",
+    "lastCheckedAt": "2026-12-07T01:20:17.217742+00:00",
+    "lastSuccessAt": "2026-12-07T01:20:17.217742+00:00",
     "lastResult": "REVIEW_REQUIRED",
     "lastMenuCount": 24,
     "lastNewCount": 0,
@@ -6524,8 +6335,8 @@
   },
   {
     "brandId": "brand-db7ae070c1a211f3",
-    "lastCheckedAt": "2026-12-06T01:05:07.365417+00:00",
-    "lastSuccessAt": "2026-12-06T01:05:07.365417+00:00",
+    "lastCheckedAt": "2026-12-07T01:20:24.341316+00:00",
+    "lastSuccessAt": "2026-12-07T01:20:24.341316+00:00",
     "lastResult": "REVIEW_REQUIRED",
     "lastMenuCount": 73,
     "lastNewCount": 0,
@@ -6637,8 +6448,8 @@
   },
   {
     "brandId": "brand-c250fc357adcb9df",
-    "lastCheckedAt": "2026-12-06T01:05:18.476271+00:00",
-    "lastSuccessAt": "2026-12-06T01:05:18.476271+00:00",
+    "lastCheckedAt": "2026-12-07T01:20:36.546041+00:00",
+    "lastSuccessAt": "2026-12-07T01:20:36.546041+00:00",
     "lastResult": "REVIEW_REQUIRED",
     "lastMenuCount": 198,
     "lastNewCount": 0,
@@ -6779,8 +6590,8 @@
   },
   {
     "brandId": "brand-1b6e60f7965bce11",
-    "lastCheckedAt": "2026-12-06T01:05:27.868524+00:00",
-    "lastSuccessAt": "2026-12-06T01:05:27.868524+00:00",
+    "lastCheckedAt": "2026-12-07T01:20:40.361202+00:00",
+    "lastSuccessAt": "2026-12-07T01:20:40.361202+00:00",
     "lastResult": "NO_CHANGE",
     "lastMenuCount": 133,
     "lastNewCount": 0,
@@ -6930,7 +6741,7 @@
   },
   {
     "brandId": "brand-5f1ac0e21ddf73b1",
-    "lastCheckedAt": "2026-12-06T01:05:28.785939+00:00",
+    "lastCheckedAt": "2026-12-07T01:20:43.327490+00:00",
     "lastSuccessAt": "2026-11-18T01:44:06.513447+00:00",
     "lastResult": "FAILED",
     "lastMenuCount": 270,
@@ -7019,8 +6830,8 @@
   },
   {
     "brandId": "brand-9fa9c3eca7bcf563",
-    "lastCheckedAt": "2026-12-06T01:06:02.084347+00:00",
-    "lastSuccessAt": "2026-12-06T01:06:02.084347+00:00",
+    "lastCheckedAt": "2026-12-07T01:21:19.223785+00:00",
+    "lastSuccessAt": "2026-12-07T01:21:19.223785+00:00",
     "lastResult": "REVIEW_REQUIRED",
     "lastMenuCount": 172,
     "lastNewCount": 0,
@@ -7107,8 +6918,8 @@
   },
   {
     "brandId": "brand-2e050b39b22a7280",
-    "lastCheckedAt": "2026-12-06T01:05:30.115285+00:00",
-    "lastSuccessAt": "2026-12-06T01:05:30.115285+00:00",
+    "lastCheckedAt": "2026-12-07T01:20:44.356124+00:00",
+    "lastSuccessAt": "2026-12-07T01:20:44.356124+00:00",
     "lastResult": "REVIEW_REQUIRED",
     "lastMenuCount": 113,
     "lastNewCount": 0,
@@ -7132,8 +6943,8 @@
   },
   {
     "brandId": "brand-01c5e2f727401b55",
-    "lastCheckedAt": "2026-12-06T01:05:33.087738+00:00",
-    "lastSuccessAt": "2026-12-06T01:05:33.087738+00:00",
+    "lastCheckedAt": "2026-12-07T01:20:47.969783+00:00",
+    "lastSuccessAt": "2026-12-07T01:20:47.969783+00:00",
     "lastResult": "REVIEW_REQUIRED",
     "lastMenuCount": 119,
     "lastNewCount": 0,
